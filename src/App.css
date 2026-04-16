@@ -1,0 +1,261 @@
+body {
+  margin: 0;
+  font-family: "Georgia", "Times New Roman", serif;
+  background:
+    radial-gradient(circle at top, rgba(255, 255, 255, 0.55), transparent 35%),
+    linear-gradient(135deg, #f8f2e9, #eadcc8);
+  color: #2f241f;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 1200px;
+}
+
+h1 {
+  font-weight: 700;
+  color: #4b3425;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.app-subtitle {
+  color: #7b5d47;
+  font-size: 1rem;
+  margin-top: -6px;
+  margin-bottom: 26px;
+  letter-spacing: 0.4px;
+}
+
+.form-control,
+.form-select {
+  border: 1px solid #c9ab81;
+  border-radius: 14px;
+  padding: 13px 15px;
+  background: #fffaf3;
+  color: #3e2d23;
+  box-shadow: 0 4px 12px rgba(120, 90, 60, 0.06);
+  transition:
+    border-color 0.3s ease,
+    box-shadow 0.3s ease,
+    transform 0.2s ease,
+    background 0.3s ease;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #a67c52;
+  box-shadow: 0 0 0 0.18rem rgba(166, 124, 82, 0.16);
+  background: #fffdf9;
+  transform: translateY(-1px);
+}
+
+.form-control::placeholder {
+  color: #9a7d67;
+}
+
+.card {
+  position: relative;
+  border: none;
+  border-radius: 22px;
+  overflow: hidden;
+  background: linear-gradient(to bottom, #fffdf9, #f8efe3);
+  box-shadow:
+    0 10px 30px rgba(74, 52, 37, 0.12),
+    0 2px 10px rgba(74, 52, 37, 0.05);
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 22px;
+  border: 1px solid rgba(201, 171, 129, 0.22);
+  pointer-events: none;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow:
+    0 20px 45px rgba(74, 52, 37, 0.18),
+    0 8px 20px rgba(74, 52, 37, 0.08);
+}
+
+.card-img-top {
+  height: 260px;
+  object-fit: cover;
+  border-bottom: 1px solid rgba(166, 124, 82, 0.16);
+  transition: transform 0.5s ease;
+}
+
+.card:hover .card-img-top {
+  transform: scale(1.04);
+}
+
+.card-body {
+  padding: 22px;
+  background: linear-gradient(to bottom, #fffaf5, #f7ecde);
+}
+
+.card-title {
+  font-size: 1.28rem;
+  font-weight: 700;
+  color: #4a3425;
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+
+.card-text {
+  color: #7a5b45;
+  font-size: 0.96rem;
+  margin-bottom: 0;
+}
+
+.text-center.mt-4 {
+  color: #6d4c36;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.modal.show {
+  animation: fadeInBg 0.25s ease;
+}
+
+.modal-dialog {
+  animation: popIn 0.3s ease;
+}
+
+.modal-content {
+  border: none;
+  border-radius: 26px;
+  overflow: hidden;
+  background: #fffaf5;
+  box-shadow:
+    0 18px 50px rgba(0, 0, 0, 0.25),
+    0 4px 18px rgba(74, 52, 37, 0.14);
+}
+
+.modal-header {
+  background: linear-gradient(135deg, #5c4033, #8b6b4a);
+  color: white;
+  border-bottom: none;
+  padding: 22px 24px;
+}
+
+.modal-title {
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.btn-close {
+  filter: invert(1);
+  opacity: 0.9;
+}
+
+.btn-close:hover {
+  opacity: 1;
+}
+
+.modal-body {
+  padding: 24px;
+  color: #3c2b21;
+  line-height: 1.85;
+  background: linear-gradient(to bottom, #fffaf5, #fcf6ee);
+}
+
+.modal-body img {
+  border-radius: 18px;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.15);
+}
+
+.modal-body strong {
+  color: #6b4b35;
+}
+
+.modal-footer {
+  border-top: 1px solid rgba(166, 124, 82, 0.15);
+  background: #f8efe3;
+  padding: 16px 24px;
+}
+
+.btn-secondary,
+.btn-danger {
+  border: none;
+  border-radius: 12px;
+  padding: 10px 18px;
+  font-weight: 600;
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease,
+    background 0.25s ease;
+}
+
+.btn-secondary {
+  background: #7b5a42;
+}
+
+.btn-secondary:hover {
+  background: #624633;
+  transform: translateY(-1px);
+}
+
+.btn-danger {
+  background: #a94438;
+}
+
+.btn-danger:hover {
+  background: #8d372d;
+  transform: translateY(-1px);
+}
+
+.row.mt-5 {
+  margin-top: 2.7rem !important;
+}
+
+@keyframes popIn {
+  from {
+    opacity: 0;
+    transform: scale(0.96) translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes fadeInBg {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 1.75rem;
+  }
+
+  .app-subtitle {
+    font-size: 0.92rem;
+    margin-bottom: 20px;
+  }
+
+  .card-img-top {
+    height: 220px;
+  }
+
+  .modal-body {
+    padding: 18px;
+  }
+
+  .form-control,
+  .form-select {
+    padding: 12px 13px;
+  }
+}
