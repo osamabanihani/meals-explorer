@@ -1,16 +1,108 @@
-# React + Vite
+# 🍽️ Meals Explorer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A beautifully designed food discovery web app built with **React** and **TheMealDB API**.
+Search for meals, filter by categories, and explore detailed recipes with a modern elegant UI.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+* 🔍 Search meals in real-time
+* 🧩 Filter by categories
+* 📋 Detailed meal view (modal popup)
+* 🧾 Ingredients & instructions display
+* 🎥 YouTube recipe link
+* 🎨 Elegant classic UI design
+* ⚡ Fast and responsive experience
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🖼️ Preview
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+<img width="1919" height="942" alt="image" src="https://github.com/user-attachments/assets/539fd824-d595-4f48-9b8a-5a0d7bf15383" />
+<img width="1919" height="948" alt="image" src="https://github.com/user-attachments/assets/1765d98a-b835-44ac-97b8-c15f3e827239" />
+<img width="1919" height="946" alt="image" src="https://github.com/user-attachments/assets/edd4cb49-40ce-4fa1-821a-e0124d481f2f" />
+
+
+
+
+---
+
+## 🛠️ Tech Stack
+
+* React (Vite)
+* Axios
+* Bootstrap
+* TheMealDB API
+* Custom CSS (Elegant UI)
+
+---
+
+## 📦 Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/osamabanihani/meals-explorer.git
+cd meals-explorer
+
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the app:
+
+```bash
+npm run dev
+```
+
+---
+
+## 🌐 API Used
+
+This project uses:
+
+👉 https://www.themealdb.com/api.php
+
+Example endpoint:
+
+```bash
+https://www.themealdb.com/api/json/v1/1/search.php?s=chicken
+```
+
+---
+
+## 📁 Project Structure
+
+```bash
+src/
+  App.jsx
+  App.css
+  main.jsx
+  MealDetails.jsx
+```
+
+---
+
+## ✨ Future Improvements
+
+* ❤️ Add Favorites system
+* 🔥 Trending meals section
+* 📱 Better mobile UI
+* 🌙 Dark mode
+
+---
+
+## 📄 License
+
+This project is for learning and practice purposes.
+
+---
+
+## 🙌 Author
+
+ by Osama Banihani
